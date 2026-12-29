@@ -1,6 +1,6 @@
 # Publication-readiness checklist
 
-**Current disposition: PUBLICATION AUTHORIZED for the staged synthetic demonstration and MIT license.**
+**Current disposition: APPROVED SNAPSHOT PUBLISHED; no separate release or workflow artifact upload was performed.**
 
 | Requirement | Status | Evidence / remaining action |
 |---|---|---|
@@ -11,13 +11,13 @@
 | SHA-256 evidence | PASSED | Fixture locks verified; source and full repository evidence manifests recorded |
 | GitHub Actions workflow | IMPLEMENTED | Minimal permissions and verified immutable action references; no push trigger; artifact upload is limited to manual dispatch; GitHub-hosted run is NOT VERIFIED |
 | Confidentiality inspection | PASSED | Completed for the staged snapshot; see `DISCLOSURE_REVIEW.md`; not a formal security audit |
-| Public repository | IMPLEMENTED | [CI1440/ICMIMB-Evaluation-Teaser](https://github.com/CI1440/ICMIMB-Evaluation-Teaser); created empty, ready for the approved snapshot |
+| Public repository | PUBLISHED | [CI1440/ICMIMB-Evaluation-Teaser](https://github.com/CI1440/ICMIMB-Evaluation-Teaser); approved 26-file snapshot is on `main` |
 | MIT licensing approval | PASSED | Publication approved by Project CI-1440 LLC founder/CEO on 2026-12-29 |
 | Qualified-counsel review | REPORTED COMPLETE | Confirmed by the organizational owner; supporting counsel documents are not included |
-| Push of staged source, fixtures, and results | AUTHORIZED | Explicitly approved for publication to the repository above |
-| GitHub Release or separate artifact upload | NOT AUTHORIZED | No release or manual workflow dispatch is included in this publication |
+| Push of staged source, fixtures, and results | PUBLISHED | Commit `60cd27d103a07000cadad8f444f04d17b7b7e027` |
+| GitHub Release or workflow artifact upload | NOT PERFORMED | No release or manual workflow dispatch/artifact upload was initiated |
 | Independent reproduction | NOT VERIFIED | No external engineering reproduction report provided |
 | Private implementation validation | NOT VERIFIED | Not included and not established by this public demo |
 | Legal, patent, export-control, and contractual review | NOT VERIFIED | Requires qualified counsel and organizational owner review |
 
-This checklist is a control record for the approved synthetic demonstration. A local test pass does not establish independent validation or any claim about private implementation technology.
+This checklist is a control record for the published synthetic demonstration. A local test pass does not establish independent validation or any claim about private implementation technology.

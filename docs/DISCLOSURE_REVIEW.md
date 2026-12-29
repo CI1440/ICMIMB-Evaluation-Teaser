@@ -1,7 +1,7 @@
 # Confidentiality inspection report
 
 **Review status:** Completed for this local repository snapshot only.
-**Publication status:** Staged synthetic demonstration and MIT publication approved by Project CI-1440 LLC on 2026-12-29.
+**Publication status:** Approved synthetic demonstration and MIT license published by Project CI-1440 LLC on 2026-12-29.
 
 ## Scope and method
 
@@ -16,7 +16,8 @@ Reviewed all 26 staged files: supplied source and fixture files, test outputs an
 - The workflow uses three immutable GitHub Actions commit references; their resolved commits were checked. It has no push trigger, and artifact upload is limited to manual `workflow_dispatch`. `pytest==9.2.0` is the only test dependency; the harness has no runtime third-party dependency.
 - The revised README distinguishes local demonstration, reproducibility procedure, unperformed independent validation, a proposed future black-box evaluation, and capabilities not disclosed. The user approved its flagged references for publication as part of the staged snapshot.
 - One supplied disclosure artifact was excluded after a potential confidentiality concern and replaced with a generic notice at the user's direction. The excluded project copy remains in private session quarantine; the original supplied archive was left unchanged.
-- The public repository was created empty with explicit authorization. Publication of the staged synthetic project and MIT license was subsequently approved by the organization's founder/CEO.
+- The approved 26-file snapshot was published to the public repository in commit `60cd27d103a07000cadad8f444f04d17b7b7e027`.
+- The push did not trigger GitHub Actions: the workflow has no push trigger. No manual workflow dispatch or artifact upload was initiated.
 - Qualified-counsel review was confirmed complete by the organizational owner; supporting counsel documents are not included in this repository.
 
 ## Limitations and disposition

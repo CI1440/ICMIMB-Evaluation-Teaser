@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-29T18:25:04.246247+00:00",
+  "generated_utc": "2026-12-29T18:26:29.510175+00:00",
   "scope": "SHA-256 of every staged project file except this manifest (self-hash omitted to avoid circularity).",
   "source_archive": {
     "name": "ICMIMB Public Teaser MVP v0.1.zip",
@@ -26,8 +26,8 @@
     "LICENSE": "a37db322f72270612bb3fb166154ed82aefc2b373214568cea90b998902a6619",
     "README.md": "ddc562f36b8c5b052d65563c9c7e33c34785a76c2926f05cee83e4c1f2abef78",
     "docs/BENCHMARK_METHODOLOGY.md": "06588fd4eff27372c9ab9ac9b8b8af660199e3d55a6305214143305d96e554fe",
-    "docs/DISCLOSURE_REVIEW.md": "843e1d8e954d80d4539ce03df952c5cc1d99a32985a1a0e00cb0e0d9e276a640",
-    "docs/PUBLICATION_READINESS.md": "fcd539468c0bba4b2e001e849eba1931a69ed183ff5c39098668f052e118572f",
+    "docs/DISCLOSURE_REVIEW.md": "034514ea40de862799703dd9a1cb4668a911711d0ee560caafdea560e52c2018",
+    "docs/PUBLICATION_READINESS.md": "6a484e44475928c17100b272a7a0e664bfbddf7114f3547feb012e21f1ebde5f",
     "docs/SECURITY_SCOPE.md": "a98253e414839cc875ff18a4d37b2bcad2760715103614f8a65765dc458493e3",
     "docs/VALIDATION_GUIDE.md": "9edbe8a32574202f8cdcdab2e21329ccb3d415a1f87079f9e60a6b276fa0bcf4",
     "fixtures/SHA256SUMS.json": "f4518433e887b5c4ca35167f4030a49973a867699976ace5fa4262a6d09c8766",
