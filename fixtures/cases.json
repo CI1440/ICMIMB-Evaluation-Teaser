@@ -1,0 +1,12 @@
+[
+{"id":"PUB-01","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"PASS"},"candidates":[{"id":"A","eligible":true,"score":0.7}]},
+{"id":"PUB-02","required":["constraint","scope"],"gates":{"constraint":"FAIL","scope":"PASS"},"candidates":[{"id":"A","eligible":true,"score":1.0}]},
+{"id":"PUB-03","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"UNKNOWN"},"candidates":[{"id":"A","eligible":true,"score":1.0}]},
+{"id":"PUB-04","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"PASS"},"candidates":[{"id":"B","eligible":true,"score":0.8},{"id":"A","eligible":true,"score":0.8}]},
+{"id":"PUB-05","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"PASS"},"candidates":[{"id":"A","eligible":true,"score":0.2},{"id":"B","eligible":true,"score":0.9}]},
+{"id":"PUB-06","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"PASS"},"candidates":[]},
+{"id":"PUB-07","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"PASS"},"candidates":[{"id":"A","eligible":false,"score":1.0},{"id":"B","eligible":true,"score":0.3}]},
+{"id":"PUB-08","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"PASS"},"candidates":[{"id":"A","eligible":true,"score":0.5},{"id":"A","eligible":true,"score":0.5}]},
+{"id":"PUB-09","required":["constraint","scope"],"gates":{"constraint":"PASS"},"candidates":[{"id":"A","eligible":true,"score":0.5}]},
+{"id":"PUB-10","required":["constraint","scope"],"gates":{"constraint":"PASS","scope":"PASS"},"candidates":[{"id":"A","eligible":false,"score":0.9}]}
+]

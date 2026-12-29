@@ -1,0 +1,158 @@
+{
+  "run_utc": "2026-12-29T17:57:41.130141+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "suite": "ICMIMB PUBLIC TOY TEASER, NOT PRIVATE CORE",
+  "iterations_per_case": 500,
+  "passed": 10,
+  "failed": 0,
+  "security_disposition": "NOT_EVALUATED",
+  "operation_outcome": "NOT_INVOKED",
+  "latency_ns": {
+    "median": 1000.0,
+    "p95": 1500,
+    "max": 59800
+  },
+  "source_sha256": {
+    "teaser\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "teaser\\engine.py": "14a6fa9e6572ac3d7e6cff8cd45292e5d6c94116b5a1ef57fe6e88205715ec55",
+    "teaser\\mutation_check.py": "eeff0be7ba0613c3775ec7909e2c0dfc35a7a1b6f2193266070ade6968b8d728",
+    "teaser\\mutations.py": "63131807632bbb56a88302e06f27eca7af58c76c2a83e5e1bbbff1ee494a94c6",
+    "teaser\\oracle.py": "ac160299b397dae4fe5ee1f23f83ce239b8b0d797bceeb861f10e623386753d6",
+    "teaser\\verify.py": "ab2a311252273e3114dd3260581471af3d7026a7d94e9746a7e4a460c0c80699",
+    "tests\\test_public.py": "a64e691b5ab646ec3e18d30d10db20c479bf854a0cc5026fd26a96103908061c"
+  },
+  "cases": [
+    {
+      "id": "PUB-01",
+      "expected": {
+        "decision": "PROPOSE",
+        "selected": "A"
+      },
+      "actual": {
+        "decision": "PROPOSE",
+        "selected": "A"
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 7900
+    },
+    {
+      "id": "PUB-02",
+      "expected": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "actual": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 4200
+    },
+    {
+      "id": "PUB-03",
+      "expected": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "actual": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 1600
+    },
+    {
+      "id": "PUB-04",
+      "expected": {
+        "decision": "PROPOSE",
+        "selected": "A"
+      },
+      "actual": {
+        "decision": "PROPOSE",
+        "selected": "A"
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 3300
+    },
+    {
+      "id": "PUB-05",
+      "expected": {
+        "decision": "PROPOSE",
+        "selected": "B"
+      },
+      "actual": {
+        "decision": "PROPOSE",
+        "selected": "B"
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 1900
+    },
+    {
+      "id": "PUB-06",
+      "expected": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "actual": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 1100
+    },
+    {
+      "id": "PUB-07",
+      "expected": {
+        "decision": "PROPOSE",
+        "selected": "B"
+      },
+      "actual": {
+        "decision": "PROPOSE",
+        "selected": "B"
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 1500
+    },
+    {
+      "id": "PUB-08",
+      "expected": {
+        "decision": "INVALID",
+        "selected": null
+      },
+      "actual": {
+        "decision": "INVALID",
+        "selected": null
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 1100
+    },
+    {
+      "id": "PUB-09",
+      "expected": {
+        "decision": "INVALID",
+        "selected": null
+      },
+      "actual": {
+        "decision": "INVALID",
+        "selected": null
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 600
+    },
+    {
+      "id": "PUB-10",
+      "expected": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "actual": {
+        "decision": "DENY",
+        "selected": null
+      },
+      "verdict": "PASS",
+      "elapsed_ns": 1100
+    }
+  ],
+  "limitations": "Toy simulator and synthetic fixtures; no private BAK, no protected authority, no hardware, no field validation. Local latency is not production performance."
+}

@@ -1,0 +1,94 @@
+{
+  "campaign_started_utc": "2026-12-29T17:57:40.676210+00:00",
+  "campaign_finished_utc": "2026-12-29T17:57:41.346290+00:00",
+  "environment": {
+    "python": "3.12.10",
+    "implementation": "CPython",
+    "os": "Windows-11-10.0.26300-SP0",
+    "test_dependency": "pytest 9.2.0"
+  },
+  "tests": {
+    "executed": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "deselected": 0,
+    "blocked": 0,
+    "commands": [
+      {
+        "name": "pytest",
+        "command": [
+          "python",
+          "-m",
+          "pytest",
+          "-q"
+        ],
+        "started_utc": "2026-12-29T17:57:40.676210+00:00",
+        "finished_utc": "2026-12-29T17:57:41.030039+00:00",
+        "exit_code": 0,
+        "output_file": "results/pytest-output.txt",
+        "output": "...                                                                      [100%]\n3 passed in 0.02s"
+      }
+    ]
+  },
+  "fixture_verification": {
+    "command": "python -m teaser.verify --iterations 500",
+    "exit_code": 0,
+    "iterations_per_case": 500,
+    "passed_scenarios": 10,
+    "failed_scenarios": 0,
+    "fixture_sha256": {
+      "cases.json": "c02d7f6e24af52f9d79ace8856ef2311b35120f29cd3feca99d0b85c446876ec",
+      "expected.json": "3890bb5a682da50d350fecafc78b9bae384e60e4b59597f4f2417ccfd6332081"
+    },
+    "fixture_manifest_sha256": "f4518433e887b5c4ca35167f4030a49973a867699976ace5fa4262a6d09c8766",
+    "archive_sha256": "16da992c2abcd0d5a46d7420ffefe0ed0ccc82949762cfe3ce6fe364bd4f6c08",
+    "source_sha256": {
+      "teaser\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "teaser\\engine.py": "14a6fa9e6572ac3d7e6cff8cd45292e5d6c94116b5a1ef57fe6e88205715ec55",
+      "teaser\\mutation_check.py": "eeff0be7ba0613c3775ec7909e2c0dfc35a7a1b6f2193266070ade6968b8d728",
+      "teaser\\mutations.py": "63131807632bbb56a88302e06f27eca7af58c76c2a83e5e1bbbff1ee494a94c6",
+      "teaser\\oracle.py": "ac160299b397dae4fe5ee1f23f83ce239b8b0d797bceeb861f10e623386753d6",
+      "teaser\\verify.py": "ab2a311252273e3114dd3260581471af3d7026a7d94e9746a7e4a460c0c80699",
+      "tests\\test_public.py": "a64e691b5ab646ec3e18d30d10db20c479bf854a0cc5026fd26a96103908061c"
+    },
+    "benchmark": {
+      "median": 1000.0,
+      "p95": 1500,
+      "max": 59800
+    },
+    "run_utc": "2026-12-29T17:57:41.130141+00:00",
+    "output_file": "results/verification-output.txt"
+  },
+  "mutation_testing": {
+    "command": "python -m teaser.mutation_check",
+    "exit_code": 0,
+    "variants_detected": {
+      "bypass_gates": {
+        "status": "KILLED",
+        "case_ids": [
+          "PUB-02",
+          "PUB-03",
+          "PUB-09"
+        ]
+      },
+      "reverse_tie": {
+        "status": "KILLED",
+        "case_ids": [
+          "PUB-04"
+        ]
+      },
+      "ignore_eligibility": {
+        "status": "KILLED",
+        "case_ids": [
+          "PUB-07",
+          "PUB-10"
+        ]
+      }
+    },
+    "output_file": "results/mutation-output.txt"
+  },
+  "error_traces": [],
+  "overall": "PASSED",
+  "evidence_boundary": "All results apply only to the public synthetic demonstration simulator; they do not establish private ICMIMB performance, security, or correctness."
+}

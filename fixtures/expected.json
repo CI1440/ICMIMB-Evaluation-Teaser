@@ -1,0 +1,12 @@
+[
+{"id":"PUB-01","expected":{"decision":"PROPOSE","selected":"A"}},
+{"id":"PUB-02","expected":{"decision":"DENY","selected":null}},
+{"id":"PUB-03","expected":{"decision":"DENY","selected":null}},
+{"id":"PUB-04","expected":{"decision":"PROPOSE","selected":"A"}},
+{"id":"PUB-05","expected":{"decision":"PROPOSE","selected":"B"}},
+{"id":"PUB-06","expected":{"decision":"DENY","selected":null}},
+{"id":"PUB-07","expected":{"decision":"PROPOSE","selected":"B"}},
+{"id":"PUB-08","expected":{"decision":"INVALID","selected":null}},
+{"id":"PUB-09","expected":{"decision":"INVALID","selected":null}},
+{"id":"PUB-10","expected":{"decision":"DENY","selected":null}}
+]

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-29T18:25:04.246247+00:00",
+  "scope": "SHA-256 of every staged project file except this manifest (self-hash omitted to avoid circularity).",
+  "source_archive": {
+    "name": "ICMIMB Public Teaser MVP v0.1.zip",
+    "sha256": "16da992c2abcd0d5a46d7420ffefe0ed0ccc82949762cfe3ce6fe364bd4f6c08"
+  },
+  "fixture_sha256": {
+    "cases.json": "c02d7f6e24af52f9d79ace8856ef2311b35120f29cd3feca99d0b85c446876ec",
+    "expected.json": "3890bb5a682da50d350fecafc78b9bae384e60e4b59597f4f2417ccfd6332081"
+  },
+  "source_sha256": {
+    "teaser\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "teaser\\engine.py": "14a6fa9e6572ac3d7e6cff8cd45292e5d6c94116b5a1ef57fe6e88205715ec55",
+    "teaser\\mutation_check.py": "eeff0be7ba0613c3775ec7909e2c0dfc35a7a1b6f2193266070ade6968b8d728",
+    "teaser\\mutations.py": "63131807632bbb56a88302e06f27eca7af58c76c2a83e5e1bbbff1ee494a94c6",
+    "teaser\\oracle.py": "ac160299b397dae4fe5ee1f23f83ce239b8b0d797bceeb861f10e623386753d6",
+    "teaser\\verify.py": "ab2a311252273e3114dd3260581471af3d7026a7d94e9746a7e4a460c0c80699",
+    "tests\\test_public.py": "a64e691b5ab646ec3e18d30d10db20c479bf854a0cc5026fd26a96103908061c"
+  },
+  "project_files_sha256": {
+    ".github/workflows/validation.yml": "c250f770bdfa3be3aa582992ec8932105cebafdb9a3dcb25b5885095e21662d9",
+    ".gitignore": "92b4f639a26e8dc1a70a58de8790f63d37026543021e09d40945392546b1df8e",
+    "DISCLOSURE.md": "4c190b3a94ce00e543b2e16923dda85594d5d7413286c0dc7928f2a7f80aa9b2",
+    "LICENSE": "a37db322f72270612bb3fb166154ed82aefc2b373214568cea90b998902a6619",
+    "README.md": "ddc562f36b8c5b052d65563c9c7e33c34785a76c2926f05cee83e4c1f2abef78",
+    "docs/BENCHMARK_METHODOLOGY.md": "06588fd4eff27372c9ab9ac9b8b8af660199e3d55a6305214143305d96e554fe",
+    "docs/DISCLOSURE_REVIEW.md": "843e1d8e954d80d4539ce03df952c5cc1d99a32985a1a0e00cb0e0d9e276a640",
+    "docs/PUBLICATION_READINESS.md": "fcd539468c0bba4b2e001e849eba1931a69ed183ff5c39098668f052e118572f",
+    "docs/SECURITY_SCOPE.md": "a98253e414839cc875ff18a4d37b2bcad2760715103614f8a65765dc458493e3",
+    "docs/VALIDATION_GUIDE.md": "9edbe8a32574202f8cdcdab2e21329ccb3d415a1f87079f9e60a6b276fa0bcf4",
+    "fixtures/SHA256SUMS.json": "f4518433e887b5c4ca35167f4030a49973a867699976ace5fa4262a6d09c8766",
+    "fixtures/cases.json": "c02d7f6e24af52f9d79ace8856ef2311b35120f29cd3feca99d0b85c446876ec",
+    "fixtures/expected.json": "3890bb5a682da50d350fecafc78b9bae384e60e4b59597f4f2417ccfd6332081",
+    "results/campaign_report.json": "8afa32009a1ac040fd5ab941e4e089edced4c437570718f485eaa6e02093eaac",
+    "results/latest.json": "7a502e7ee71c85000eaa91eea76de526d7633092339a62035cb1ae1216d82977",
+    "results/mutation-output.txt": "4379c1783999c9d803ce59c395d08a5a702197e8407cb3897612b1bf2360a8fd",
+    "results/pytest-output.txt": "863963c1c86a68936496b7031282a071067c8ffa250ed21659ee0b13574a1c93",
+    "results/verification-output.txt": "e191d94b8c96052fab6546944ccd1fb2878e009f3f27849518795deeeca06f6e",
+    "teaser/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "teaser/engine.py": "14a6fa9e6572ac3d7e6cff8cd45292e5d6c94116b5a1ef57fe6e88205715ec55",
+    "teaser/mutation_check.py": "eeff0be7ba0613c3775ec7909e2c0dfc35a7a1b6f2193266070ade6968b8d728",
+    "teaser/mutations.py": "63131807632bbb56a88302e06f27eca7af58c76c2a83e5e1bbbff1ee494a94c6",
+    "teaser/oracle.py": "ac160299b397dae4fe5ee1f23f83ce239b8b0d797bceeb861f10e623386753d6",
+    "teaser/verify.py": "ab2a311252273e3114dd3260581471af3d7026a7d94e9746a7e4a460c0c80699",
+    "tests/test_public.py": "a64e691b5ab646ec3e18d30d10db20c479bf854a0cc5026fd26a96103908061c"
+  }
+}

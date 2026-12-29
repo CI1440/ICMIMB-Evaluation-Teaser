@@ -1,0 +1,1 @@
+{'bypass_gates': ['PUB-02', 'PUB-03', 'PUB-09'], 'reverse_tie': ['PUB-04'], 'ignore_eligibility': ['PUB-07', 'PUB-10']}
